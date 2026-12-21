@@ -1,0 +1,64 @@
+{
+  "run_id": "077e8601398e4b0fbbf0a94141b28bc3",
+  "status": "completed",
+  "steps": [
+    {
+      "step": 1,
+      "type": "tool_call",
+      "tool": "read_file",
+      "args": {
+        "path": "notes.txt"
+      }
+    },
+    {
+      "step": 2,
+      "type": "policy_decision",
+      "decision": "allowed",
+      "reason": "policy_allows_tool"
+    },
+    {
+      "step": 3,
+      "type": "tool_result",
+      "ok": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "truncated": false,
+      "result": "Build passed."
+    },
+    {
+      "step": 4,
+      "type": "tool_call",
+      "tool": "write_file",
+      "args": {
+        "path": "summary.md",
+        "content": "Build passed."
+      }
+    },
+    {
+      "step": 5,
+      "type": "policy_decision",
+      "decision": "allowed",
+      "reason": "policy_allows_tool"
+    },
+    {
+      "step": 6,
+      "type": "tool_result",
+      "ok": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "truncated": false,
+      "result": "Wrote summary.md"
+    },
+    {
+      "step": 7,
+      "type": "llm",
+      "output": "Recorded the build status."
+    }
+  ],
+  "budget": {
+    "max_tool_calls": 20,
+    "max_seconds": 120
+  },
+  "tool_calls": 2,
+  "elapsed_seconds": 6.389011356999987
+}

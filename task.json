@@ -1,0 +1,9 @@
+{
+  "task": "Record the status from notes.txt.",
+  "workspace_files": {"notes.txt": "Build passed."},
+  "script": [
+    {"tool_call": {"name": "read_file", "args": {"path": "notes.txt"}}},
+    {"tool_call": {"name": "write_file", "args": {"path": "summary.md", "content": "Build passed."}}},
+    {"text": "Recorded the build status."}
+  ]
+}
